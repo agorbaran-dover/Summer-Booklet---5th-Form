@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Summer English Revision Booklet</title>
+<title>Summer English Adventure Workbook</title>
 <style>
 :root{--navy:#142b49;--blue:#28658c;--teal:#2b8581;--ink:#263342;--muted:#657386;--line:#dce3e8;--pale:#eaf3f6;--gold:#e8b85c}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#eef2f4;color:var(--ink);font:16px/1.62 Arial,Helvetica,sans-serif}
@@ -11,11 +11,58 @@ header{background:linear-gradient(135deg,#142b49,#28658c);color:white;padding:54
 .layout{max-width:1280px;margin:auto;display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;padding:24px}nav{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;background:white;border:1px solid var(--line);border-radius:16px;padding:18px}nav h2{font-size:1rem;color:var(--navy);margin:0 0 10px}nav a{display:block;color:#43566a;text-decoration:none;padding:7px 9px;border-radius:8px;font-size:.9rem}nav a:hover{background:var(--pale);color:var(--navy)}main{min-width:0}section,.intro-card{background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(20px,4vw,38px);margin-bottom:22px;box-shadow:0 4px 16px #19324a08}h2.section-title{color:var(--navy);font-size:1.8rem;line-height:1.2;margin:0 0 8px}h3{color:var(--blue);margin:28px 0 10px;font-size:1.22rem}h4{color:var(--navy);margin:18px 0 8px}.lead{color:var(--muted);margin-top:0}.unit-label{display:inline-block;background:#e6f1f3;color:#246b70;font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:20px;margin-bottom:12px}.note{background:#fff7e7;border-left:4px solid var(--gold);padding:12px 16px;border-radius:8px;margin:16px 0}.tip{background:var(--pale);border-left:4px solid var(--teal);padding:12px 16px;border-radius:8px;margin:16px 0}
 table{width:100%;border-collapse:collapse;margin:14px 0 20px;font-size:.94rem}th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}th{background:#edf3f6;color:var(--navy)}.formula{background:#f3f6f8;border:1px solid var(--line);border-radius:10px;padding:12px 15px;font-weight:700;color:var(--navy);margin:9px 0}.example{padding:10px 14px;border-left:3px solid #80b7b5;background:#f7fbfb;margin:8px 0;border-radius:0 8px 8px 0}.example strong{color:#1d6566}.practice{background:#fbfcfd;border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}.practice h4{margin-top:0}ol.questions{padding-left:24px}ol.questions li{padding:5px 0 9px}.answer-line{display:block;border-bottom:1px solid #9eabb6;height:25px;margin:5px 0 4px}textarea.student{width:100%;min-height:78px;border:1px solid #cbd5dc;border-radius:8px;padding:10px;font:inherit;resize:vertical;background:white}details{margin:12px 0;border:1px solid var(--line);border-radius:9px;padding:10px 13px;background:white}summary{cursor:pointer;color:var(--blue);font-weight:700}footer{text-align:center;color:#dce8ef;background:var(--navy);padding:32px 18px;margin-top:20px}button{border:0;border-radius:9px;padding:11px 16px;background:var(--teal);color:white;font-weight:700;cursor:pointer;font-size:.95rem}button.secondary{background:#e7eef2;color:var(--navy)}.toolbar{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;max-width:1280px;margin:16px auto 0;padding:0 24px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:850px){.layout{grid-template-columns:1fr;padding:14px}nav{position:relative;top:0;max-height:none}nav .navlinks{columns:2}.toolbar{padding:0 14px}}@media(max-width:560px){.grid2{grid-template-columns:1fr}table{font-size:.84rem}th,td{padding:7px}}@media print{body{background:white;font-size:11pt}.toolbar,nav,button{display:none!important}.layout{display:block;padding:0;max-width:none}section,.intro-card{box-shadow:none;border:0;border-radius:0;margin:0;padding:18px 10px;break-inside:avoid}header{background:white;color:#142b49;padding:20px}header p,header .eyebrow{color:#43566a}footer{background:white;color:#142b49}details{break-inside:avoid}details:not([open])>*:not(summary){display:block}a{color:inherit}}
+
+/* Playful student-friendly theme */
+:root{--navy:#29446b;--blue:#477db4;--teal:#42a69b;--ink:#304158;--muted:#687b91;--line:#dce7ef;--pale:#edf7fb;--gold:#f2c45f}
+body{background:#f2f7fb}
+header{background:radial-gradient(circle at 12% 18%,#ffffff30 0 4px,transparent 5px),radial-gradient(circle at 88% 25%,#ffffff24 0 6px,transparent 7px),linear-gradient(135deg,#405e92,#62a9bd 60%,#81c9bf);position:relative;overflow:hidden}
+header:before{content:"⭐";position:absolute;left:5%;top:18px;font-size:2rem;transform:rotate(-15deg)}
+header:after{content:"🚀";position:absolute;right:5%;bottom:16px;font-size:2.3rem;transform:rotate(-18deg)}
+header h1{text-shadow:0 3px 0 #284a7740;letter-spacing:.02em}
+header .eyebrow{color:#f4fcff}
+.hero-meta span{background:#ffffff24}
+section,.intro-card{border:2px solid #e1ebf2;border-radius:22px;box-shadow:0 8px 22px #274a6910}
+section:nth-of-type(3n+1){border-top:6px solid #f3c766}
+section:nth-of-type(3n+2){border-top:6px solid #74c5bd}
+section:nth-of-type(3n){border-top:6px solid #8fb4e1}
+.unit-label{background:#fff1c9;color:#805d17;border-radius:30px}
+h2.section-title{color:#29446b}
+.practice{background:#f8fbff;border:1.5px dashed #bfd2e1;border-radius:16px}
+.formula{background:#edf6fc;border-color:#d4e5f1;border-radius:12px}
+.example{background:#f0faf7;border-left-color:#54b5a7}
+.note{background:#fff8e5}
+.student-tools{max-width:1280px;margin:14px auto 0;padding:0 24px}
+.student-banner{background:#fff;border:2px solid #e1ebf2;border-radius:18px;padding:15px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;box-shadow:0 6px 16px #274a690c}
+.student-banner .mascot{font-size:2.3rem}
+.student-banner strong{color:#29446b}
+.student-banner .dash-copy{flex:1;min-width:190px}
+.progress-wrap{min-width:170px;flex:1}
+.progress-track{height:11px;border-radius:20px;background:#e7eef5;overflow:hidden;margin-top:6px}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#4db6a6,#77b6e5);border-radius:20px;transition:width .25s}
+.toolbar{max-width:1280px;justify-content:flex-end}
+button{background:#3c9f96;border-radius:24px;padding:10px 17px;box-shadow:0 3px 0 #287a73}
+button:hover{filter:brightness(1.04);transform:translateY(-1px)}
+button.secondary{background:#eaf1f8;color:#29446b;box-shadow:0 3px 0 #d3dfea}
+.answer-input,.answer-text{display:block;width:100%;margin:9px 0 4px;border:2px solid #d4e1eb;border-radius:11px;padding:10px 12px;background:#fff;font:inherit;color:#273c55;outline:none}
+.answer-input:focus,.answer-text:focus{border-color:#5aaea6;box-shadow:0 0 0 3px #5aaea622}
+.answer-text{min-height:66px;resize:vertical}
+.answer-feedback{display:block;padding:8px 11px;margin:6px 0 4px;border-radius:10px;font-size:.9rem;line-height:1.45}
+.answer-feedback.correct{background:#e9f8ef;color:#21633e;border:1px solid #b8e2c8}
+.answer-feedback.incorrect{background:#fff2e8;color:#8a4b20;border:1px solid #f2d0b5}
+.answer-feedback.open{background:#eef5fb;color:#45617d;border:1px solid #d3e2ef}
+.practice-check{margin-top:12px}
+.practice-result{font-weight:700;color:#29446b;margin:9px 0 0;min-height:1.4em}
+footer{background:linear-gradient(135deg,#344e7c,#438d9e);border-radius:26px 26px 0 0}
+footer h2:before{content:"🌟 "}
+@media(max-width:850px){.student-tools{padding:0 14px}}
+@media print{.student-tools,.practice-check,.student-banner{display:none!important}.answer-input,.answer-text{border:0;border-bottom:1px solid #9eabb6;border-radius:0;background:white;box-shadow:none;min-height:28px}.answer-feedback{display:none!important}}
+
 </style>
 </head>
 <body>
-<header><div class="eyebrow">English • Summer practice • A2–B1</div><h1>SUMMER ENGLISH<br>REVISION BOOKLET</h1><p>Grammar explanations, examples, question formation and plenty of practice to help you feel more confident in English.</p><div class="hero-meta"><span>Grammar-focused</span><span>Question formation in every unit</span><span>Self-check activities</span></div></header>
-<div class="toolbar"><button onclick="window.print()">Print / Save as PDF</button><button class="secondary" onclick="document.querySelectorAll('details').forEach(d=>d.open=!d.open)">Show / hide answer keys</button></div>
+<header><div class="eyebrow">English • Summer practice • A2–B1</div><div style="font-size:2.2rem;margin-top:12px" aria-hidden="true">🦊 ✏️ 🌈</div><h1>SUMMER ENGLISH<br>REVISION BOOKLET</h1><p>Grammar explanations, examples, question formation and plenty of practice to help you feel more confident in English.</p><div class="hero-meta"><span>Grammar-focused</span><span>Question formation in every unit</span><span>Self-check activities</span></div></header>
+<div class="student-tools"><div class="student-banner"><div class="mascot" aria-hidden="true">🦊</div><div class="dash-copy"><strong>Your English adventure starts here!</strong><div class="small">Type your answers, press CHECK MY ANSWERS and learn from every mistake. You can come back to your saved work on this device.</div></div><div class="progress-wrap"><strong id="progress-label">Your progress: 0%</strong><div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div><span class="small" id="progress-detail">0 correct answers yet</span></div></div></div>
+<div class="toolbar"><button onclick="window.print()">🖨️ Print / Save as PDF</button><button class="secondary" onclick="document.querySelectorAll('details').forEach(d=>d.open=!d.open)">📖 Answer key</button><button class="secondary" onclick="resetWorkbook()">↻ Reset my answers</button><button onclick="checkEverything()">⭐ Check all answers</button></div>
 <div class="layout">
 <nav><h2>BOOKLET CONTENTS</h2><div class="navlinks">
 <a href="#welcome">Welcome</a><a href="#comparatives">1. Comparatives</a><a href="#could">2. Could / Couldn't</a><a href="#perfect">3. Present Perfect</a><a href="#past">4. Past Simple</a><a href="#future">5. Will / Going to</a><a href="#must">6. Must / Mustn't</a><a href="#usedto">7. Used to</a><a href="#adjadv">8. Adjectives & Adverbs</a><a href="#mixed">9. Grammar in context</a><a href="#questionlab">10. Question formation lab</a><a href="#final">11. Final challenge</a><a href="#checklist">Progress checklist</a><a href="#answers">Answer key</a></div></nav>
@@ -51,4 +98,140 @@ table{width:100%;border-collapse:collapse;margin:14px 0 20px;font-size:.94rem}th
 </section>
 </main></div>
 <footer><h2>WELL DONE!</h2><p>You have completed your Summer English Revision Booklet.</p><p>Keep practising, keep asking questions and remember: mistakes are part of learning.</p><strong>See you next school year!</strong></footer>
+
+<script>
+const ANSWER_KEY = {"comparatives":[[{"accept":["smaller the smallest"],"why":"For small, add -er and -est. A superlative normally uses THE."},{"accept":["heavier the heaviest"],"why":"Heavy ends in consonant + y, so y changes to i before -er and -est."},{"accept":["more interesting the most interesting"],"why":"Interesting is a long adjective: use MORE for the comparative and THE MOST for the superlative."},{"accept":["better the best"],"why":"Good is irregular: better is the comparative and the best is the superlative."},{"accept":["hotter the hottest"],"why":"Hot doubles its final consonant before -er and -est."},{"accept":["worse the worst"],"why":"Bad is irregular: worse and the worst."}],[{"accept":["faster"],"why":"A comparison between two things uses the comparative form and THAN."},{"accept":["most interesting"],"why":"For a long adjective, use THE MOST to form the superlative."},{"accept":["heavier"],"why":"Heavy becomes heavier; remove y and add -ier."},{"accept":["worst"],"why":"Bad has the irregular superlative form THE WORST."},{"accept":["hotter"],"why":"Hot becomes hotter because the final consonant is doubled."}],[{"accept":["which city is larger"],"why":"With BE, place the question word first, then BE, then the subject."},{"accept":["is an elephant bigger than a horse"],"why":"For a Yes/No question with BE, move IS before the subject. Keep THAN in the comparison."},{"accept":["what is the most beautiful place"],"why":"Start with WHAT, then use IS before the subject. Superlatives usually take THE."},{"accept":["who is the tallest in your class"],"why":"WHO is the question word; use IS before the superlative description."}],[{"accept":["what is the largest animal in the world","which animal is the largest in the world"],"why":"The answer identifies a superlative, so ask WHAT or WHICH animal and use IS + THE LARGEST."},{"accept":["which is more beautiful the mountains or the city","are the mountains more beautiful than the city"],"why":"The answer compares two things, so use WHICH ... IS MORE BEAUTIFUL or ARE ... MORE BEAUTIFUL THAN ...?"},{"accept":["who is taller than you","who is the taller person in your family"],"why":"The answer compares height, so ask WHO ... IS TALLER THAN ...?"}]],"could":[[{"accept":["couldn't"],"why":"Babies cannot walk independently, so the negative past ability is COULDN'T."},{"accept":["could"],"why":"COULD describes an ability someone had in the past."},{"accept":["couldn't"],"why":"A little child could not drive a car, so use COULDN'T."},{"accept":["couldn't"],"why":"The fog made seeing the mountains impossible, so use COULDN'T."},{"accept":["could"],"why":"Use COULD for a past ability. Check that the sentence makes sense for the person."}],[{"accept":["she couldn't dance"],"why":"Make a negative past-ability sentence with COULDN'T + base verb."},{"accept":["they couldn't speak french"],"why":"COULDN'T comes before the base verb SPEAK. Do not add -ed."},{"accept":["my brother couldn't ride a bicycle"],"why":"COULDN'T is followed by the base verb RIDE."}],[{"accept":["could you read when you were five"],"why":"Start a Yes/No question with COULD, then the subject, then the base verb."},{"accept":["what could your grandfather do"],"why":"For a Wh- question, put WHAT first, followed by COULD + subject + base verb."},{"accept":["could they swim"],"why":"Start the Yes/No question with COULD. Do not add DID."},{"accept":["why couldn't she come"],"why":"WHY comes first; keep COULDN'T before the subject and base verb."}],[{"accept":["could you ride a bike when you were six"],"why":"The answer begins 'Yes, I could', so the question starts with COULD YOU ...?"},{"accept":["what could he do"],"why":"The answer gives an ability, so ask WHAT COULD HE DO?"},{"accept":["could they understand the instructions"],"why":"The short answer 'No, they couldn't' matches the question COULD THEY ...?"}]],"perfect":[[{"accept":["has never flown"],"why":"With SHE, use HAS + past participle. FLY is irregular: flown."},{"accept":["have already finished"],"why":"With WE, use HAVE + past participle. FINISH is regular: finished."},{"accept":["have eaten"],"why":"In a question, HAVE comes before the subject. EAT has the past participle EATEN."},{"accept":["have visited"],"why":"With MY PARENTS (they), use HAVE + past participle VISITED."},{"accept":["has not written"],"why":"With HE, use HAS NOT + past participle. WRITE is irregular: written."}],[{"accept":["i haven't visited france"],"why":"Make a Present Perfect negative with HAVEN'T + past participle."},{"accept":["she hasn't eaten breakfast"],"why":"With SHE, use HASN'T + past participle EATEN."},{"accept":["they haven't finished the project"],"why":"With THEY, use HAVEN'T + past participle FINISHED."}],[{"accept":["have you travelled abroad"],"why":"Move HAVE before YOU. Keep the past participle TRAVELLED."},{"accept":["has she seen that film"],"why":"Move HAS before SHE. SEE becomes the past participle SEEN."},{"accept":["have they finished their homework"],"why":"Move HAVE before THEY. FINISHED remains the past participle."}],[{"accept":["where have you travelled"],"why":"Begin with WHERE, then HAVE + subject + past participle."},{"accept":["how many countries has she visited"],"why":"HOW MANY asks about a count. Use HAS because the subject is SHE."},{"accept":["what have they eaten"],"why":"Begin with WHAT, then HAVE + subject + past participle EATEN."},{"accept":["how long has he lived here"],"why":"HOW LONG asks about duration. Use HAS with HE."}],[{"accept":["have you visited italy"],"why":"A Yes/No experience question starts with HAVE + subject + past participle."},{"accept":["which books has she read"],"why":"The answer gives a number of books. Ask WHICH books or HOW MANY books ... HAS SHE READ?"},{"accept":["how many books has she read"],"why":"The answer gives a number, so HOW MANY books has she read? is appropriate."},{"accept":["how long have they lived here"],"why":"HOW LONG asks about duration; use HAVE because the subject is THEY."}]],"past":[[{"accept":["visited"],"why":"Yesterday is a finished past time. Use the regular Past Simple form VISITED."},{"accept":["went"],"why":"GO is irregular: its Past Simple form is WENT."},{"accept":["bought"],"why":"BUY is irregular: its Past Simple form is BOUGHT."},{"accept":["didn't eat"],"why":"After DIDN'T, use the base verb EAT, not ATE."},{"accept":["saw"],"why":"SEE is irregular: its Past Simple form is SAW."}],[{"accept":["she didn't travel to spain"],"why":"Use DIDN'T + base verb TRAVEL. Do not use travelled after DIDN'T."},{"accept":["they didn't eat pizza"],"why":"Use DIDN'T + base verb EAT, not ate."},{"accept":["he didn't finish the exercise"],"why":"Use DIDN'T + base verb FINISH."}],[{"accept":["did you visit the park"],"why":"Start a Past Simple Yes/No question with DID + subject + base verb."},{"accept":["did she go to school"],"why":"GO returns to its base form after DID: Did she go?"},{"accept":["did they watch the film"],"why":"Use DID + THEY + WATCH. The main verb stays in the base form."}],[{"accept":["where did you go last weekend"],"why":"Start with WHERE, then DID + subject + base verb GO."},{"accept":["what did she buy"],"why":"BUY is in its base form because DID already marks the past."},{"accept":["when did they arrive"],"why":"Use WHEN + DID + subject + base verb ARRIVE."},{"accept":["who did he visit"],"why":"Use WHO + DID + subject + base verb VISIT."}],[{"accept":["where did you go last summer"],"why":"Ask WHERE + DID + subject + base verb GO."},{"accept":["when did she arrive"],"why":"The answer gives a time, so use WHEN + DID + subject + base verb ARRIVE."},{"accept":["what did they eat for lunch"],"why":"The answer gives food, so ask WHAT + DID + subject + base verb EAT."}]],"future":[[{"accept":["is going to"],"why":"Visible dark clouds are evidence, so use BE GOING TO for this prediction."},{"accept":["will"],"why":"I THINK introduces an opinion-based prediction, so WILL is natural."},{"accept":["are going to"],"why":"A hotel booking shows an existing plan: use ARE GOING TO."},{"accept":["will"],"why":"Answering the ringing phone is a spontaneous decision: use WILL."},{"accept":["are going to"],"why":"A warning about someone falling is a prediction based on present evidence: use ARE GOING TO."}],[{"accept":["she won't travel tomorrow"],"why":"The negative of WILL is WON'T + base verb."},{"accept":["they aren't going to play tennis"],"why":"For THEY, use AREN'T GOING TO + base verb."},{"accept":["i won't forget your birthday"],"why":"WILL NOT contracts to WON'T. Follow it with the base verb FORGET."}],[{"accept":["will you study tonight"],"why":"Move WILL before the subject to make a Yes/No question."},{"accept":["is she going to visit her cousins"],"why":"Move IS before SHE. Keep GOING TO + base verb."},{"accept":["will they win the competition"],"why":"Start with WILL + subject + base verb."},{"accept":["is he going to cook dinner"],"why":"Move IS before HE. Use GOING TO + base verb."}],[{"accept":["what are you going to do next summer"],"why":"Start with WHAT, then ARE + subject + GOING TO + base verb."},{"accept":["where will they travel"],"why":"Start with WHERE, then WILL + subject + base verb."},{"accept":["when is she going to leave"],"why":"Use WHEN + IS + subject + GOING TO + base verb."},{"accept":["who will help us"],"why":"WHO is the subject in this question, so write WHO WILL HELP US?"}],[{"accept":["when are you going to visit your grandparents"],"why":"The answer gives a time, so ask WHEN + ARE YOU GOING TO ...?"},{"accept":["what do you think people will use"],"why":"The answer is a prediction with WILL. Ask WHAT DO YOU THINK ... WILL USE?"},{"accept":["where is she going to stay"],"why":"The answer gives a place, so ask WHERE + IS SHE GOING TO STAY?"}]],"must":[[{"accept":["must"],"why":"Listening to teachers is an expected obligation: MUST."},{"accept":["mustn't"],"why":"Running near a swimming pool is prohibited for safety: MUSTN'T."},{"accept":["must"],"why":"Protecting animals and habitats is an important responsibility: MUST."},{"accept":["mustn't"],"why":"Leaving rubbish in a park is prohibited: MUSTN'T."},{"accept":["must"],"why":"Washing hands before eating is an important hygiene rule: MUST."}],[{"accept":["students mustn't use their phones during the test"],"why":"To make the rule negative, add N'T to MUST. MUSTN'T means prohibited."},{"accept":["people mustn't throw rubbish into rivers"],"why":"Use MUSTN'T + base verb THROW to express a prohibition."},{"accept":["children mustn't play with dangerous objects"],"why":"Use MUSTN'T + base verb PLAY. Do not add TO after MUSTN'T."}],[{"accept":["must students bring their books"],"why":"Start the question with MUST, followed by the subject and base verb."},{"accept":["must visitors wait here"],"why":"For a Yes/No question, move MUST before VISITORS."},{"accept":["must we finish today"],"why":"MUST comes before WE in the question."}],[{"accept":["what must students bring"],"why":"Start with WHAT, then MUST + subject + base verb."},{"accept":["where must we wait"],"why":"Start with WHERE, then MUST + subject + base verb."},{"accept":["why must people protect forests"],"why":"WHY asks for a reason. Keep MUST before the subject."}],[{"accept":["before 8:00 a.m."],"why":"The text says students must arrive before 8:00 a.m."},{"accept":["yes they must"],"why":"The rule says they must bring their books. A short answer is YES, THEY MUST."},{"accept":["no they mustn't"],"why":"Phones are prohibited during lessons, so the answer is NO, THEY MUSTN'T."},{"accept":["the classroom"],"why":"The text says students must keep the classroom clean."}]],"usedto":[[{"accept":["used to"],"why":"A repeated childhood activity uses USED TO."},{"accept":["didn't use to"],"why":"Smartphones were not part of their childhood, so DIDN'T USE TO is appropriate."},{"accept":["used to"],"why":"The contrast with NOW shows a past situation that changed: USED TO."},{"accept":["didn't use to"],"why":"The contrast 'but now he loves them' signals a past situation that changed: DIDN'T USE TO LIKE."},{"accept":["used to"],"why":"A repeated past routine uses USED TO."}],[{"accept":["i didn't use to watch cartoons"],"why":"The negative pattern is DIDN'T USE TO + base verb."},{"accept":["she didn't use to have long hair"],"why":"After DIDN'T, write USE TO (not USED TO)."},{"accept":["they didn't use to travel every summer"],"why":"After DIDN'T USE TO, use the base form TRAVEL."}],[{"accept":["did you use to play football"],"why":"Start with DID + subject + USE TO + base verb."},{"accept":["did your parents use to walk to school"],"why":"After DID, use USE TO, then the base verb WALK."},{"accept":["did she use to have a pet"],"why":"Use DID + SHE + USE TO + HAVE."}],[{"accept":["where did you use to live"],"why":"Begin with WHERE, then DID + subject + USE TO + base verb."},{"accept":["what did your grandfather use to do"],"why":"Begin with WHAT, then DID + subject + USE TO + base verb."},{"accept":["who did they use to visit"],"why":"WHO asks about a person; use DID + THEY + USE TO + VISIT."},{"accept":["when did she use to wake up"],"why":"WHEN asks about the time; use DID + SHE + USE TO + WAKE UP."}],[{"accept":["what did you use to do in the garden"],"why":"The answer gives an activity, so ask WHAT DID YOU USE TO DO?"},{"accept":["where did your family use to live"],"why":"The answer gives a place, so ask WHERE DID YOUR FAMILY USE TO LIVE?"},{"accept":["did you use to like reading"],"why":"The answer is No, I didn't, so the matching Yes/No question is DID YOU USE TO LIKE READING?"}]],"adjadv":[[{"accept":["careful"],"why":"An adjective describes a noun: a careful student."},{"accept":["fluently"],"why":"An adverb describes the action SPEAKS: speaks fluently."},{"accept":["happy"],"why":"BE is followed by an adjective: the children are happy."},{"accept":["safely"],"why":"The adverb SAFELY describes how the father drives."},{"accept":["well"],"why":"WELL is the adverb form of GOOD."},{"accept":["hard"],"why":"HARD means with effort. HARDLY has a different meaning."}],[{"accept":["careful"],"why":"Before the noun DRIVER, use the adjective CAREFUL."},{"accept":["beautifully"],"why":"The adverb BEAUTIFULLY describes how she sings."},{"accept":["quietly"],"why":"The adverb QUIETLY describes how the students listened."},{"accept":["good"],"why":"Before the noun PLAYER, use the adjective GOOD."},{"accept":["easily"],"why":"The adverb EASILY describes how they completed the task."}],[{"accept":["is she friendly"],"why":"Use BE before the subject in a Yes/No adjective question: IS SHE ...?"},{"accept":["does he drive carefully"],"why":"Use DOES + subject + base verb DRIVE, followed by the adverb CAREFULLY."},{"accept":["how did they work"],"why":"Ask HOW, then DID + subject + base verb."},{"accept":["what is the landscape like"],"why":"The expression WHAT ... LIKE? asks for a description."}],[{"accept":["how does she speak"],"why":"The answer describes how she speaks, so ask HOW DOES SHE SPEAK?"},{"accept":["is he a friendly person"],"why":"The answer is a Yes/No description with BE: IS HE ...?"},{"accept":["how did they work"],"why":"The answer describes the manner, so ask HOW DID THEY WORK?"}]],"mixed":[[{"accept":["france italy and spain"],"why":"The first sentence names France, Italy and Spain."},{"accept":["no mia had never travelled abroad"],"why":"The text says Mia had never travelled abroad before the trip."},{"accept":["the eiffel tower"],"why":"In Paris she visited the Eiffel Tower."},{"accept":["italy"],"why":"The text says Italy is the most interesting country she has ever visited."},{"accept":["leave their bags unattended"],"why":"The family mustn't leave their bags unattended."},{"accept":["greece"],"why":"The last sentence says she is going to visit Greece next summer."}],null,[{"accept":["he used to wake up early and walk to school with his friends"],"why":"The text says he used to wake up early and walk to school with his friends."},{"accept":["no he couldn't"],"why":"The text says he didn't use to have a computer or mobile phone; it doesn't directly say he couldn't use one. Accept: No, he didn't use to have a computer."},{"accept":["children can communicate with people from different countries and learn online"],"why":"The text explains that children can communicate with people from different countries and learn online."},{"accept":["they mustn't spend all day using electronic devices"],"why":"The text says children mustn't spend all day using electronic devices."},{"accept":["the writer thinks modern life is more comfortable"],"why":"The final sentence says the writer thinks modern life is more comfortable."}]],"questionlab":[[{"accept":["have"],"why":"Present Perfect questions begin with HAVE/HAS."},{"accept":["could"],"why":"COULD is already the auxiliary for a past ability question."},{"accept":["did"],"why":"Past Simple questions use DID + base verb."},{"accept":["are"],"why":"Going to questions begin with AM/IS/ARE."},{"accept":["must"],"why":"MUST can move to the beginning of an obligation question."},{"accept":["did"],"why":"Used to questions use DID + subject + USE TO."},{"accept":["will"],"why":"WILL moves before the subject in a future Yes/No question."},{"accept":["is"],"why":"BE moves before the subject in a comparison using BE."}],[{"accept":["have you ever ridden a horse"],"why":"Put HAVE before the subject YOU; use the past participle RIDDEN."},{"accept":["where did they go yesterday"],"why":"Start with WHERE, then DID + subject + base verb GO."},{"accept":["could your sister read at age four"],"why":"COULD comes before the subject; the verb stays in its base form."},{"accept":["what are you going to do"],"why":"Start with WHAT, then ARE + subject + GOING TO + base verb."},{"accept":["why must we save water"],"why":"Start with WHY, then MUST + subject + base verb."},{"accept":["did he use to live here"],"why":"After DID, use USE TO (not USED TO)."},{"accept":["who will help you"],"why":"WHO is the subject, followed by WILL + base verb HELP."},{"accept":["what is the most exciting activity"],"why":"Start with WHAT, then IS + the subject phrase."},{"accept":["how does she speak english"],"why":"Start with HOW, then DOES + subject + base verb SPEAK."}],[{"accept":["how many countries have you visited"],"why":"The answer gives a number, so ask HOW MANY COUNTRIES ... HAVE YOU VISITED?"},{"accept":["where did you go last weekend"],"why":"The answer gives a place, so ask WHERE DID YOU GO?"},{"accept":["could she ride a bicycle"],"why":"The short answer YES, SHE COULD matches a COULD question."},{"accept":["when are they going to travel"],"why":"The answer gives a time, so ask WHEN ARE THEY GOING TO TRAVEL?"},{"accept":["what must students bring"],"why":"The answer identifies an obligation and an object, so ask WHAT MUST STUDENTS BRING?"},{"accept":["what did he use to play with his grandfather"],"why":"The answer describes a past habit; use WHAT DID HE USE TO PLAY ...?"},{"accept":["which animal is larger than the elephant"],"why":"Ask WHICH animal, then IS + subject + comparative adjective."},{"accept":["how does she dance"],"why":"The answer describes manner, so ask HOW DOES SHE DANCE?"}]],"final":[[{"accept":["taller"],"why":"A comparison between two people uses the comparative TALLER."},{"accept":["the most beautiful"],"why":"For a long adjective superlative, use THE MOST BEAUTIFUL."},{"accept":["could"],"why":"COULD describes an ability in the past."},{"accept":["have"],"why":"Present Perfect questions start with HAVE for YOU."},{"accept":["did"],"why":"Past Simple questions use DID + base verb GO."},{"accept":["is going to"],"why":"Visible clouds are evidence: IS GOING TO is appropriate."},{"accept":["must"],"why":"MUST expresses an obligation."},{"accept":["use to"],"why":"After DID, use USE TO, not USED TO."},{"accept":["clearly"],"why":"The adverb CLEARLY describes how she speaks."},{"accept":["are"],"why":"Going to questions begin with ARE for THEY."}],[{"accept":["travelled"],"why":"Last year is a finished past time: use Past Simple TRAVELLED."},{"accept":["have seen"],"why":"Use HAVE + past participle SEEN for a life experience."},{"accept":["didn't use to like"],"why":"The negative pattern is DIDN'T USE TO + base verb LIKE."},{"accept":["did visit"],"why":"A Past Simple question uses DID + subject + base verb VISIT."},{"accept":["are going to explore"],"why":"A future plan uses ARE GOING TO + base verb EXPLORE."},{"accept":["could play"],"why":"A past ability uses COULD + base verb PLAY."},{"accept":["mustn't use"],"why":"A prohibition uses MUSTN'T + base verb USE."},{"accept":["has studied"],"why":"With MY SISTER, use HAS + past participle STUDIED."}],[{"accept":["did you go to school yesterday"],"why":"After DID, use the base verb GO, not WENT."},{"accept":["she could swim when she was five"],"why":"COULD is followed directly by the base verb SWIM; do not add TO."},{"accept":["i visited brazil last year"],"why":"LAST YEAR is a finished past time, so use Past Simple VISITED, not Present Perfect."},{"accept":["they didn't use to play outside"],"why":"After DIDN'T, use USE TO, not USED TO."},{"accept":["she is going to travel next week"],"why":"After GOING TO, use the base verb TRAVEL, not TRAVELS."},{"accept":["he drives very carefully"],"why":"Use the adverb CAREFULLY to describe how he drives."}],[{"accept":["where did you travel last summer"],"why":"The answer gives a destination, so ask WHERE + DID + subject + base verb."},{"accept":["have you finished your homework"],"why":"The answer is Yes, I have, so begin with HAVE + YOU + past participle."},{"accept":["what could she do when she was six"],"why":"The answer gives a past ability, so ask WHAT COULD SHE DO?"},{"accept":["what are you going to do tomorrow"],"why":"The answer gives an action and future plan, so ask WHAT ARE WE GOING TO DO?"},{"accept":["must students use their phones during lessons"],"why":"The question asks about the rule; MUST moves before the subject."},{"accept":["what did you use to play with"],"why":"The answer identifies a past habit, so use WHAT DID YOU USE TO PLAY WITH?"},{"accept":["what is the fastest land animal"],"why":"The answer is a superlative, so ask WHAT IS THE FASTEST LAND ANIMAL?"},{"accept":["how does she speak"],"why":"The answer describes manner, so ask HOW DOES SHE SPEAK?"}]]};
+const STORAGE_KEY = "summer-english-workbook-v2";
+function normalise(value){
+ return String(value||"").toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"")
+ .replace(/[’‘]/g,"'").replace(/[^a-z0-9' ]/g," ").replace(/\\s+/g," ").trim();
+}
+function makeField(id, isOpen){
+ const el=document.createElement(isOpen?"textarea":"input");
+ el.className=isOpen?"answer-text":"answer-input";
+ if(!isOpen) el.type="text";
+ el.placeholder=isOpen?"Write your answer here...":"Type your answer here...";
+ el.setAttribute("aria-label","Your answer");
+ el.dataset.answerId=id;
+ return el;
+}
+function updateProgress(){
+ const fields=[...document.querySelectorAll(".answer-input")].filter(x=>x.dataset.gradeable==="true");
+ const done=fields.filter(x=>x.dataset.isCorrect==="true").length;
+ const pct=fields.length?Math.round(done/fields.length*100):0;
+ document.getElementById("progress-label").textContent="Your progress: "+pct+"%";
+ document.getElementById("progress-fill").style.width=pct+"%";
+ document.getElementById("progress-detail").textContent=done+" of "+fields.length+" auto-check answers correct";
+}
+function persist(){
+ try{
+  const values={};
+  document.querySelectorAll("[data-answer-id]").forEach(el=>values[el.dataset.answerId]=el.value);
+  localStorage.setItem(STORAGE_KEY,JSON.stringify(values));
+ }catch(e){}
+}
+function setupWorkbook(){
+ document.querySelectorAll("section[id]").forEach(section=>{
+  const blocks=[...section.querySelectorAll(".practice")];
+  blocks.forEach((block,bi)=>{
+   const list=block.querySelector("ol.questions");
+   if(!list)return;
+   const config=(ANSWER_KEY[section.id]||[])[bi]||null;
+   const lis=[...list.querySelectorAll(":scope > li")];
+   lis.forEach((li,qi)=>{
+    const expected=config&&config[qi]?config[qi]:null;
+    const id=section.id+"-"+bi+"-"+qi;
+    const oldLine=li.querySelector(".answer-line");
+    const field=makeField(id,!expected);
+    if(expected){
+     field.dataset.gradeable="true";
+     field.dataset.expected=JSON.stringify(expected.accept);
+     field.dataset.why=expected.why;
+    }else{
+     field.dataset.gradeable="false";
+    }
+    if(oldLine) oldLine.replaceWith(field); else li.appendChild(field);
+    const feedback=document.createElement("div");
+    feedback.className="answer-feedback";
+    feedback.hidden=true;
+    feedback.setAttribute("aria-live","polite");
+    li.appendChild(feedback);
+   });
+   const check=document.createElement("button");
+   check.className="practice-check";
+   check.type="button";
+   check.textContent="✅ Check my answers";
+   check.addEventListener("click",()=>checkBlock(block));
+   block.appendChild(check);
+   const result=document.createElement("p");
+   result.className="practice-result";
+   result.setAttribute("aria-live","polite");
+   block.appendChild(result);
+  });
+ });
+ try{
+  const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}");
+  document.querySelectorAll("[data-answer-id]").forEach(el=>{
+   if(Object.prototype.hasOwnProperty.call(saved,el.dataset.answerId)) el.value=saved[el.dataset.answerId];
+  });
+ }catch(e){}
+ document.querySelectorAll("[data-answer-id]").forEach(el=>el.addEventListener("input",()=>{persist();el.dataset.isCorrect="false";updateProgress()}));
+ updateProgress();
+}
+function checkField(field){
+ const li=field.closest("li");
+ const feedback=li.querySelector(".answer-feedback");
+ feedback.hidden=false;
+ feedback.className="answer-feedback";
+ if(!field.value.trim()){
+  feedback.classList.add("incorrect");
+  feedback.textContent="✏️ Write an answer first. You can do it!";
+  field.dataset.isCorrect="false";
+  return {graded:field.dataset.gradeable==="true",correct:false};
+ }
+ if(field.dataset.gradeable!=="true"){
+  feedback.classList.add("open");
+  feedback.innerHTML="💡 This is an open-ended answer. Check that you answered the question, used the correct grammar and included details. You can compare your work with the reading or ask your teacher to review it.";
+  return {graded:false,correct:false};
+ }
+ const expected=JSON.parse(field.dataset.expected||"[]");
+ const answer=normalise(field.value);
+ const correct=expected.some(item=>normalise(item)===answer);
+ field.dataset.isCorrect=String(correct);
+ if(correct){
+  feedback.classList.add("correct");
+  feedback.textContent="🌟 Correct! "+field.dataset.why;
+ }else{
+  feedback.classList.add("incorrect");
+  feedback.textContent="Not quite — let's learn from it. "+field.dataset.why+" A correct answer is: "+expected[0]+". Check the word order, auxiliary or verb form and try again.";
+ }
+ return {graded:true,correct};
+}
+function checkBlock(block){
+ const fields=[...block.querySelectorAll("[data-answer-id]")];
+ let correct=0,total=0,open=0;
+ fields.forEach(field=>{
+  const result=checkField(field);
+  if(result.graded){total++;if(result.correct)correct++}else open++;
+ });
+ const result=block.querySelector(".practice-result");
+ result.textContent="⭐ You got "+correct+" out of "+total+" automatically checked answers correct."+(open?" "+open+" open-ended response(s) need your own review.":"");
+ updateProgress();persist();
+}
+function checkEverything(){
+ document.querySelectorAll(".practice").forEach(block=>{
+  if(block.querySelector(".practice-check"))checkBlock(block);
+ });
+}
+function resetWorkbook(){
+ if(!confirm("Do you want to clear all your saved answers on this device?"))return;
+ try{localStorage.removeItem(STORAGE_KEY)}catch(e){}
+ document.querySelectorAll("[data-answer-id]").forEach(el=>{el.value="";el.dataset.isCorrect="false";});
+ document.querySelectorAll(".answer-feedback").forEach(el=>{el.hidden=true;el.textContent="";});
+ document.querySelectorAll(".practice-result").forEach(el=>el.textContent="");
+ updateProgress();
+}
+document.addEventListener("DOMContentLoaded",setupWorkbook);
+</script>
+
 </body></html>
